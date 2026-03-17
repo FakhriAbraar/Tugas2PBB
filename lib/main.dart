@@ -48,7 +48,7 @@ class _HomePageState extends State<HomePage> {
             padding: EdgeInsets.all(15),
             color: Color(0xFFA9C7D8),
             child: Image.network(
-              'https://picsum.photos/400', // ganti dengan gambar kamu
+              'https://picsum.photos/400',
               height: 200,
               width: double.infinity,
               fit: BoxFit.cover,
