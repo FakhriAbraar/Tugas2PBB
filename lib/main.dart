@@ -47,8 +47,8 @@ class _HomePageState extends State<HomePage> {
             margin: EdgeInsets.symmetric(horizontal: 20),
             padding: EdgeInsets.all(15),
             color: Color(0xFFA9C7D8),
-            child: Image.network(
-              'https://picsum.photos/400',
+            child: Image.asset(
+              'assets/gunungfuji.jpg',
               height: 200,
               width: double.infinity,
               fit: BoxFit.cover,
@@ -79,7 +79,7 @@ class _HomePageState extends State<HomePage> {
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [
-                buildCategory(Icons.home, "Food"),
+                buildCategory(Icons.fastfood, "Food"),
                 buildCategory(Icons.landscape, "Scenery"),
                 buildCategory(Icons.people, "People"),
               ],
